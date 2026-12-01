@@ -67,8 +67,8 @@ $$C(T) = \frac{K}{T} + \frac{D(h + c\theta)}{\theta^2 T}\left(e^{\theta T} - \th
 ### 5.1. Clonar o repositório e configurar o ambiente Python
 
 ```bash
-git clone [https://github.com/](https://github.com/)<seu-usuario>/<nome-do-repositorio>.git
-cd <nome-do-repositorio>
+git clone [[https://github.com/](https://github.com/)<seu-usuario>/<nome-do-repositorio>.git](https://github.com/lexonse/Acai-Optima.git)
+cd Acai-Optima
 
 python -m venv .venv
 ```
