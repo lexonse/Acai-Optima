@@ -2,7 +2,7 @@
 
 Sistema full stack de apoio à decisão e motor simbólico em **SymPy** para determinação do ciclo ótimo de reposição de estoque de produtos altamente perecíveis, aplicado à cadeia produtiva do açaí em Belém/PA.
 
-> **Projeto do 2º Bimestre — Resolução Diferencial de Problemas**  
+> **Projeto do 4º Semestre — Resolução Diferencial de Problemas**  
 > **Instituição:** Centro Universitário do Estado do Pará (CESUPA)  
 > **Curso:** Ciência da Computação  
 > **Professor:** Pedro Girotto  
